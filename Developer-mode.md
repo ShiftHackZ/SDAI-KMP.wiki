@@ -1,6 +1,6 @@
 ❗️ Introduced since version 0.6.3
 
-## Developer Mode
+## Features
 
 ### Debugging
 
