@@ -1,5 +1,7 @@
 Welcome to the SDAI (Stable Diffusion Android Implementation) wiki!
 
+![](https://github.com/ShiftHackZ/Stable-Diffusion-Android/blob/master/docs/assets/github-header-image.png)
+
 ## Features
 
 - Can use server environment powered by [AI Horde](https://stablehorde.net/) (a crowdsourced distributed cluster of Stable Diffusion workers)
