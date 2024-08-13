@@ -1,3 +1,7 @@
+## Available models
+
+All the models available is Local Diffusion are hosted in [ShiftHackZ/Local-Diffusion-Models-SDAI-ONNX](https://github.com/ShiftHackZ/Local-Diffusion-Models-SDAI-ONXX) repository.
+
 ## How to load custom model
 
 1. Make sure you installed SDAI FOSS (either from [GitHub Releases APK](https://github.com/ShiftHackZ/Stable-Diffusion-Android/releases) or [F-Droid](https://f-droid.org/packages/com.shifthackz.aisdv1.app.foss). (build from Google Play does not allow custom model loading)
