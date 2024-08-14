@@ -57,3 +57,5 @@ cd Stable-Diffusion-Android
 ```bash
 ./gradlew clean assembleFossRelease
 ```
+
+5. Take the output apk, it will be located at: **./Stable-Diffusion-Android/app/build/outputs/apk/foss/release/app-foss-release.apk**
