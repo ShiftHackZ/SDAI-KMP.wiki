@@ -23,6 +23,7 @@ cd Stable-Diffusion-Android
 ### Screenshots
 
 Example of successfully passed Unit Tests console output:
+
 ![swappy-20240814_195236](https://github.com/user-attachments/assets/35c64d46-9fc3-41c0-9912-145e48419bb8)
 
 ## SDAI FOSS Release build
