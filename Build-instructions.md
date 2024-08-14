@@ -1,3 +1,9 @@
+## Run Unit tests
+
+### Instructions
+
+
+
 ## SDAI FOSS Release build
 
 Requirements:
@@ -15,5 +21,17 @@ sudo pacman -S jdk17-openjdk
 2. Clone project (if not already)
 
 ```bash
-git clone 
+git clone https://github.com/ShiftHackZ/Stable-Diffusion-Android.git 
+```
+
+3. Navigate to cloned directory
+
+```bash
+cd Stable-Diffusion-Android 
+```
+
+4. Build
+
+```bash
+./gradlew clean assembleFossRelease
 ```
