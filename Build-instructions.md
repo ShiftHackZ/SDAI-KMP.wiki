@@ -2,7 +2,23 @@
 
 ### Instructions
 
+1. Clone project (if not already)
 
+```bash
+git clone https://github.com/ShiftHackZ/Stable-Diffusion-Android.git 
+```
+
+2. Navigate to cloned directory
+
+```bash
+cd Stable-Diffusion-Android 
+```
+
+3. Run Unit Test locally
+
+```bash
+./gradlew clean assembleFossRelease
+```
 
 ## SDAI FOSS Release build
 
