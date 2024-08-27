@@ -59,11 +59,3 @@ User interface of the app is translated for languages listed in this table:
 | Turkish | 0.4.1 | `Translated` |
 | Russian | 0.5.5 | `Translated` |
 | Chinese (Simplified) | 0.6.2 | `Translated` |
-
-## Difference between builds from Google Play and F-Droid/GitHub releases
-
-As Google Play has some policies that app needs to be compliant with in order to be allowed to publish on Google Play there are some differences between builds distributed via Google Play and F-Droid/GitHub releases, listed in this table:
-
-| Feature | Google Play build | F-Droid/GitHub build | Reason |
-| --- |:---:|:---:| --- |
-| Sideloading LocalDiffusion custom model | ❌ | ✅ | Google Play does not allow publishing apps with `android.permission.MANAGE_EXTERNAL_STORAGE` permission, which is required to read custom model files from external storage directly. |
